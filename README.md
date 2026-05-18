@@ -41,3 +41,17 @@ d55d792 Adicionei os utensílios necessários para a receita
 0626381 Adicionei o título: Receita de bolo de Fubá
 d06ab0e chore: adicionei o gitignore
 2d740b8 Criação do README e do Soma.py
+
+#HISTÓRICO DE BRANCHES
+
+*   a29dd3a (HEAD -> master) fix: Consertado conflito de merge no título do README
+|\  
+| * 09151ad (feature/teste-conflito-b) feat: Teste de conflito de merge no título do README b
+* | b6673a3 (feature/teste-conflito-a) feat: Teste de conflito de merge no título do README
+|/  
+* e709eae feature: Adicionado função de divisão
+* b74c0de feat: Adicionado função de multiplicação
+* 92847e3 (origin/master) docs: Ajustado o histórico
+* 0e560af Revert "docs: Adicionado quantas pessoas a receita serve"
+* 733bf4a docs: Corrigidos erros ortográficos
+* 3db57d1 docs: Adicionado quantas pessoas a receita serve
